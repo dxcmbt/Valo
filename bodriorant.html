@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>bodriorant</title>
+    <link rel="stylesheet" href="css/bodriorant.css">
+
+</head>
+
+<main>
+
+    <body>
+        <center>
+            <form>
+
+                <h1>Registro - Tarreo Valorant</h1>
+                <img src="imagen/valorantlogo.png" alt="Valorant Logo" class="valorantlogo" width="80px" height="80px">
+                <img src="imagen/logoucsc.png" alt="UCSC Logo" class="ucsclogo" width="80px" height="80px">
+
+                <label for="name">Nombre:</label><br></br>
+                <input type="text" id="name" name="name" required minlength="3" max="10">
+                <br></br>
+                <label for="RiotID">Riot ID: (Incluye el tag #LAS)</label><br></br>
+                <input type="text" id="RiotID" name="RiotID" required minlength="5" maxlength="50"
+                    placeholder="Ej: Nickname #LAS" pattern="^[a-zA-Z0-9]+#LAS">
+                <br></br>
+                <label for="Correo">Correo Electrónico:</label><br></br>
+                <input type="email" id="Correo" name="Correo" required minlength="5" maxlength="50"
+                    placeholder="Ej: ejemplo@gmail.com" pattern="^[a-zA-Z0-9]+@[a-zA-Z0-9]+\.[a-zA-Z0-9]+">
+                <br></br>
+                <label for="Edad"> Edad: </label><br></br>
+                <input type="number" id="Edad" name="Edad" required min="17" max="99" placeholder="Min: 17">
+
+                <h2>Rango actual en Valorant</h2>
+
+                <select id="Region" name="Region" required width="150px" height="150px">
+                    <option value="opcion">Selecciona tu rango</option>
+                    <option value="Bronce">Bronce</option>
+                    <option value="Plata">Plata</option>
+                    <option value="Platino">Platino</option>
+                    <option value="Ascendente">Ascendente</option>
+                </select>
+                <br></br>
+                <button type="submit" class="submit"> Confirmar inscripcion</button>
+
+            </form>
+        </center>
+    </body>
+
+</main>
+
+</html>
